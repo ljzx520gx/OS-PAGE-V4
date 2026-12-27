@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="PageLabV4">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/PageLabV4.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
